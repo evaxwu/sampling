@@ -35,35 +35,48 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 12. Limitations, known biases, etc
 13. Link to documentation and any additional sources used
 
-
 # Your Changes
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic: `3`
 
 Describe the purpose of your survey:
 ```
-write your answer here...
+The purpose of my survey is to examine the relationship between age and musical taste, specifically perceptions of popular music. I aim to investigate this relationship from both cross-sectional (between-subjects) and retrospective longitudinal (within-subjects) perspectives. Longitudinally, I hope to examine whether individuals' musical tastes change as they grow older. Cross-sectionally, I aim to investigate whether this relationship differs across generations, by comparing the musical tastes of individuals from different age groups.
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-write your answer here...
+- Target population: individuals of all ages who listen to popular music
+- Sampling frame: a list or accessible pool of individuals from which participants can be recruited, such as UofT students, facult, and staff, community organizations, online survey panels, or social media platforms
+- Sampling units: the individual people selected or recruited from the sampling frame to participate in the survey
+- Observational units: each individual's reported musical taste at different ages (nested within each sampling unit)
 ```
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
-9. write your question here... (optional)
-10. write your question here... (optional)
+1. What is your favourite song at the moment?
+
+2. How old are you? (Please enter your age in years.)
+
+3. What was your favourite song during elementary school (approximately ages 6–11)?
+
+4. What was your favourite song during middle school (approximately ages 12–14)?
+
+5. What was your favourite song during high school (approximately ages 15–18)?
+
+6. What was your favourite song after high school (if applicable)?
+
+For the following questions, please indicate how much you agree or disagree with each statement, using a 5-point scale (1 = Strongly disagree, 5 = Strongly agree).
+
+7. Popular music today is better than popular music when I was younger.
+
+8. I find it easier to relate to popular music from my youth than to popular music today.
+
+9. My appreciation of popular music has changed as I have grown older.
+
+10. My musical preferences have become more diverse as I have grown older.
 ```
 
 ## Part B - Survey Evaluation:
@@ -71,7 +84,43 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-write your answer here
+1. Sample type: cross-sectional, stratified, two-stage probability sampling. The population was first divided into 27 strata based on province and Census Metropolitan Areas (CMAs). Groups of telephone numbers associated with households were selected. One eligible individual aged 15 or older was randomly selected from each sampled household. Rejective sampling was used (a sub-sampling procedure where volunteers and a randomly selected half of non-volunteers did a long interview, while the other half of non-volunteers did a short interview).
+
+2. Sample size: 16760 (~41.9% of 40,000 invitations); Initial field sample = 50,000 units; Invitations to complete electronic questionnaire = 40,000 households; Expected completed questionnaires = 24,000
+
+3. Target population: all persons 15 years of age and older living in private households in the ten provinces of Canada, excluding residents of Yukon, Northwest Territories and Nunavut and full-time (residing for more than six months) residents of institutions.
+
+4. Sampling frame: landline and cellular telephone numbers from the Census and various administrative sources with Statistics Canada's dwelling frame
+
+5. Survey mode(s): electronic questionnaire or through CATI (computer assisted telephone interviewing)
+
+6. Timeline: September to December 2018; reference period was the 12 months preceding the interview date
+
+7. Response rate: 41.9%
+
+8. Weights: recorded in the WGHT_PER variable; adjustments: initial sampling weights, rejective sampling adjustment, non-response adjustment, income calibration, demographic adjustment; bootstrap weights for design-based variance estimation
+
+9. Data processing: used Social Survey Processing Environment (SSPE). Family edits: family relationships were checked to ensure the integrity of matrix data. Consistency edits: e.g., check the respondent age against the respondent birth date. Flow edits: to ensure respondents followed the correct path and fix off-path situations. Error detection was done through edits programmed into the CATI system. The CATI data capture program allowed a valid range of codes for each question and built-in edits, and automatically follows the flow of the questionnaire. All survey records were subjected to computer edits throughout the course of the interview. The CATI system principally edited the flow of the questionnaire and identified out of range values. As a result, such problems were immediately resolved with the respondent. If the interviewer was unable to correctly resolve the detected errors, the interviewer bypassed the edit and forwarded the data to head office for resolution. All interviewer comments were reviewed and taken into account by head office editing. Head office performed the same checks as the CATI system as well as the more detailed edits discussed previously.
+
+10. Cleaning, imputation, etc: A record with missing information was identified as a recipient record. The recipient was compared with other complete records, known as donor records, based on selected characteristics. Donor records are rank ordered with a scoring system and data from the most similar donor was used to fill in the missing values. If multiple donors received the same highest score, one was randomly selected. When donor imputation was not possible, mean imputation among a pool of donors was used. Imputation was conducted in nine stages, covering personal and family income, formal volunteering, informal volunteering, donations, and solicitation methods. Income information was obtained from linking tax records. Respondents were informed about this linkage and could object to it. In particular, personal income information was obtained from 2017 T1FF records for 81.9% of respondents. Family income information was obtained for 81.7% of households. Missing income information for the remaining respondents was imputed.
+
+11. Sources of error: 
+
+- Sampling error, because the survey only collected information from a sample of the target population, estimates may differ from the values that would have been obtained if every eligible person had participated. Statistics Canada used bootstrap methods to estimate sampling variability.
+- Coverage error: households without telephones, as well as households with telephone services not covered by the current frame
+- Non-response error: Some selected households or individuals did not participate, though survey estimates will be adjusted (i.e. weighted) to account for non-response cases
+- Response errors: Respondents may misunderstand questions, misremember activities, or provide inaccurate answers. Statistics Canada used automated checks and manual editing to minimize these errors
+- Processing errors: Errors may occur during data entry, editing, coding, or other data-processing procedures
+
+12. Limitations, known biases, etc: 
+
+- Selection & coverage biases: households without telephones, as well as households with telephone services not covered by the current frame, represent a part of the target population that was excluded from the surveyed population; unequal probabilities of selection of respondents, significant differences in sampling fractions between strata (some areas were over-represented in the sample relative to their populations while some other areas were relatively underrepresented)
+
+- Non-response bias: rejection rates varied significantly by province and by respondent type (i.e. a respondent who volunteered versus someone who didn't volunteer), non-response rates may vary by demographic group 
+
+- Self-report bias: The survey relied on respondents reporting their own behaviours. Some individuals may overreport socially desirable behaviours, such as charitable donations or volunteering, because they want to present themselves favourably. Participants' answers might also not reflect the truth because they could not accurately recall their actual experiences within the past 12 months.
+
+13. Links to documentation and any additional sources used: https://www23.statcan.gc.ca/imdb/p2sv.pl?Function=getSurvey&Id=796234&utm_source=chatgpt.com & https://odesi.ca/en/details?id=/odesi/doi__10-5683_SP3_U1AYY0.xml & https://www150.statcan.gc.ca/n1/en/catalogue/45250011
 ```
 
 ## Rubric
